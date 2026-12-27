@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 284" role="img" aria-label="Can a fast decision model choose moves for an LLM planner? An exploratory negative result in Blocksworld">
+<defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#a9b8cc"/></marker></defs>
+<rect x="1" y="1" width="1198" height="282" rx="14" fill="#0b1220" stroke="#223047" stroke-width="2"/>
+<g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">
+<text x="56" y="112" font-size="40" fill="#f1f5f9" text-anchor="start" font-weight="700">Can a fast decision model</text>
+<text x="56" y="162" font-size="40" fill="#f1f5f9" text-anchor="start" font-weight="700">choose moves for an LLM planner?</text>
+<text x="56" y="212" font-size="23" fill="#2dd4bf" text-anchor="start" font-weight="400">An exploratory negative result in Blocksworld</text>
+<rect x="850" y="214" width="30" height="26" rx="4" fill="#134e4a" stroke="#2dd4bf" stroke-width="2"/>
+<text x="865" y="233" font-size="17" fill="#f1f5f9" text-anchor="middle" font-weight="600">C</text>
+<rect x="888" y="214" width="30" height="26" rx="4" fill="#0f1a2b" stroke="#3b4d68" stroke-width="2"/>
+<text x="903" y="233" font-size="17" fill="#f1f5f9" text-anchor="middle" font-weight="600">E</text>
+<rect x="888" y="186" width="30" height="26" rx="4" fill="#0f1a2b" stroke="#3b4d68" stroke-width="2"/>
+<text x="903" y="205" font-size="17" fill="#f1f5f9" text-anchor="middle" font-weight="600">D</text>
+<rect x="888" y="158" width="30" height="26" rx="4" fill="#0f1a2b" stroke="#3b4d68" stroke-width="2"/>
+<text x="903" y="177" font-size="17" fill="#f1f5f9" text-anchor="middle" font-weight="600">B</text>
+<rect x="888" y="130" width="30" height="26" rx="4" fill="#0f1a2b" stroke="#3b4d68" stroke-width="2"/>
+<text x="903" y="149" font-size="17" fill="#f1f5f9" text-anchor="middle" font-weight="600">F</text>
+<rect x="888" y="102" width="30" height="26" rx="4" fill="#0f1a2b" stroke="#3b4d68" stroke-width="2"/>
+<text x="903" y="121" font-size="17" fill="#f1f5f9" text-anchor="middle" font-weight="600">A</text>
+<rect x="926" y="214" width="30" height="26" rx="4" fill="#134e4a" stroke="#2dd4bf" stroke-width="2"/>
+<text x="941" y="233" font-size="17" fill="#f1f5f9" text-anchor="middle" font-weight="600">G</text>
+<rect x="1060" y="214" width="30" height="26" rx="4" fill="#134e4a" stroke="#2dd4bf" stroke-width="2"/>
+<text x="1075" y="233" font-size="17" fill="#f1f5f9" text-anchor="middle" font-weight="600">C</text>
+<rect x="1060" y="186" width="30" height="26" rx="4" fill="#134e4a" stroke="#2dd4bf" stroke-width="2"/>
+<text x="1075" y="205" font-size="17" fill="#f1f5f9" text-anchor="middle" font-weight="600">G</text>
+<rect x="1060" y="158" width="30" height="26" rx="4" fill="#0f1a2b" stroke="#3b4d68" stroke-width="2"/>
+<text x="1075" y="177" font-size="17" fill="#f1f5f9" text-anchor="middle" font-weight="600">A</text>
+<rect x="1060" y="130" width="30" height="26" rx="4" fill="#0f1a2b" stroke="#3b4d68" stroke-width="2"/>
+<text x="1075" y="149" font-size="17" fill="#f1f5f9" text-anchor="middle" font-weight="600">F</text>
+<rect x="1060" y="102" width="30" height="26" rx="4" fill="#0f1a2b" stroke="#3b4d68" stroke-width="2"/>
+<text x="1075" y="121" font-size="17" fill="#f1f5f9" text-anchor="middle" font-weight="600">E</text>
+<rect x="1060" y="74" width="30" height="26" rx="4" fill="#0f1a2b" stroke="#3b4d68" stroke-width="2"/>
+<text x="1075" y="93" font-size="17" fill="#f1f5f9" text-anchor="middle" font-weight="600">B</text>
+<rect x="1060" y="46" width="30" height="26" rx="4" fill="#0f1a2b" stroke="#3b4d68" stroke-width="2"/>
+<text x="1075" y="65" font-size="17" fill="#f1f5f9" text-anchor="middle" font-weight="600">D</text>
+<path d="M976 170H1040" fill="none" stroke="#a9b8cc" stroke-width="2.5" marker-end="url(#m)"/>
+<text x="903" y="264" font-size="17" fill="#a9b8cc" text-anchor="middle" font-weight="400">start</text>
+<text x="1075" y="264" font-size="17" fill="#a9b8cc" text-anchor="middle" font-weight="400">goal</text>
+</g>
+</svg>
