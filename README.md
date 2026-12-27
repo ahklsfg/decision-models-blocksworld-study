@@ -3,10 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/status-exploratory%20pilot-fbbf24?style=flat-square&labelColor=0f1a2b" alt="Status: exploratory pilot" />
-  <img src="https://img.shields.io/badge/offline%20tests-93-2dd4bf?style=flat-square&labelColor=0f1a2b" alt="93 offline tests" />
-  <img src="https://img.shields.io/badge/API%20keys%20to%20reproduce-none-60a5fa?style=flat-square&labelColor=0f1a2b" alt="No API keys needed to reproduce" />
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-94a3b8?style=flat-square&labelColor=0f1a2b" alt="MIT license" /></a>
+  <img src="docs/figures/facts.svg" width="100%" alt="32 hybrid systems tested, 12 hard states with exact scoring, 93 offline tests, 0 API keys needed to reproduce" />
 </p>
 
 <p align="center">
