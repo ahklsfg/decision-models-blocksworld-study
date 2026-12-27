@@ -9,7 +9,7 @@
 | **Status** | Exploratory pilot on development data. Not peer reviewed or independently replicated |
 | **AI assistance** | Code, analysis and text prepared with Claude Code under the authors' direction |
 
-This report explains the whole project in one place: the idea, the system, each phase, the results and what they mean. [STUDY.md](../STUDY.md) is the shorter, paper-style version with related work and references.
+This report explains the whole project in one place: the idea, the system, each phase, the results and what they mean. [STUDY.md](../STUDY.md) is the paper-style version with related work and references.
 
 ## Contents
 
