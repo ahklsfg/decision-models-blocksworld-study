@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 130" role="img" aria-label="32 hybrid systems tested, 12 hard states with exact scoring, 93 offline tests, 0 API keys needed to reproduce">
+<g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" text-anchor="middle">
+<rect x="1" y="1" width="286" height="128" rx="12" fill="#0b1220" stroke="#223047" stroke-width="2"/><text x="144" y="66" font-size="46" font-weight="700" fill="#60a5fa">32</text><text x="144" y="102" font-size="20" fill="#a9b8cc">hybrid systems tested</text>
+<rect x="305" y="1" width="286" height="128" rx="12" fill="#0b1220" stroke="#223047" stroke-width="2"/><text x="448" y="66" font-size="46" font-weight="700" fill="#2dd4bf">12</text><text x="448" y="102" font-size="20" fill="#a9b8cc">hard states, exact scoring</text>
+<rect x="609" y="1" width="286" height="128" rx="12" fill="#0b1220" stroke="#223047" stroke-width="2"/><text x="752" y="66" font-size="46" font-weight="700" fill="#fbbf24">93</text><text x="752" y="102" font-size="20" fill="#a9b8cc">offline tests</text>
+<rect x="913" y="1" width="286" height="128" rx="12" fill="#0b1220" stroke="#223047" stroke-width="2"/><text x="1056" y="66" font-size="46" font-weight="700" fill="#f1f5f9">0</text><text x="1056" y="102" font-size="20" fill="#a9b8cc">API keys to reproduce</text>
+</g>
+</svg>
