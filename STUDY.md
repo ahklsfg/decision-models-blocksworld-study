@@ -1,6 +1,6 @@
 # Can one-pass decision models choose actions for an LLM planner? An exploratory negative result in Blocksworld
 
-- **Authors:** [ahklsfg](https://github.com/ahklsfg) and [Homd11](https://github.com/Homd11)
+- **Authors:** Ahmed Khaled ([ahklsfg](https://github.com/ahklsfg)) and Ahmed Yasser ([Homd11](https://github.com/Homd11))
 - **Experiments:** 12 to 14 November 2026. **Write-up:** 27 December 2026.
 - **Status:** exploratory pilot on development data. Not peer reviewed. The held-out test set was never used.
 

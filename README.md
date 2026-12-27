@@ -50,7 +50,7 @@ python scripts/reproduce_study.py
 
 ## Authors
 
-[ahklsfg](https://github.com/ahklsfg) and [Homd11](https://github.com/Homd11). Prepared with AI assistance (Claude Code).
+Ahmed Khaled ([ahklsfg](https://github.com/ahklsfg)) and Ahmed Yasser ([Homd11](https://github.com/Homd11)). Prepared with AI assistance (Claude Code).
 
 ## License
 
