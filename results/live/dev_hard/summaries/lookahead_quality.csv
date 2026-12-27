@@ -1,0 +1,4 @@
+pool,source,n_tasks,option_level_accuracy,task_level_all_correct,well_formed_rate,parse_failure_rate,n_options,n_wrong_state,n_malformed,n_missing_predictions,truncated_rate
+legal,llm,12,1.0,1.0,1.0,0.0,88,0,0,0,0.0
+llm,llm,12,1.0,1.0,1.0,0.0,16,0,0,0,0.0
+llm_diverse,llm,12,1.0,1.0,1.0,0.0,48,0,0,0,0.0

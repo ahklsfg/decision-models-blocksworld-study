@@ -1,0 +1,9 @@
+{
+  "{\"extra_payload\": {\"provider\": {\"allow_fallbacks\": false, \"only\": [\"cohere/fp8\"], \"require_parameters\": true}, \"reasoning\": {\"effort\": \"none\"}}, \"model\": \"deepseek/deepseek-v4.1-flash\", \"provider\": \"openrouter-chat\", \"url\": \"https://openrouter.ai/api/v1/chat/completions\"}": {
+    "available": true,
+    "time": "2026-11-13T00:52:40",
+    "provider": "logprob:openrouter-chat|openrouter-chat/Cohere",
+    "model_returned": "deepseek/deepseek-v4.1-flash",
+    "allowed_mass": 0.9916908446069781
+  }
+}

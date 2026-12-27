@@ -1,0 +1,173 @@
+comparison,a,b,scope,n,accuracy_diff_a_minus_b,ci95_low,ci95_high
+evaluator,legal/corrupt100/gemini,legal/corrupt100/jev,shared eligible tasks,12,-0.0833,-0.25,0.0
+evaluator,legal/corrupt100/gemini,legal/corrupt100/logprob,shared eligible tasks,12,-0.0833,-0.3333,0.1667
+evaluator,legal/corrupt100/jev,legal/corrupt100/logprob,shared eligible tasks,12,0.0,-0.3333,0.3333
+evaluator,legal/corrupt25/gemini,legal/corrupt25/jev,shared eligible tasks,12,0.1667,0.0,0.4167
+evaluator,legal/corrupt25/gemini,legal/corrupt25/logprob,shared eligible tasks,12,-0.0833,-0.4167,0.25
+evaluator,legal/corrupt25/jev,legal/corrupt25/logprob,shared eligible tasks,12,-0.25,-0.5833,0.0833
+evaluator,legal/corrupt50/gemini,legal/corrupt50/jev,shared eligible tasks,12,0.0,-0.25,0.25
+evaluator,legal/corrupt50/gemini,legal/corrupt50/logprob,shared eligible tasks,12,-0.25,-0.5,0.0
+evaluator,legal/corrupt50/jev,legal/corrupt50/logprob,shared eligible tasks,12,-0.25,-0.5833,0.0833
+evaluator,legal/exact/gemini,legal/exact/jev,shared eligible tasks,12,-0.1667,-0.4167,0.0
+evaluator,legal/exact/gemini,legal/exact/logprob,shared eligible tasks,12,-0.5,-0.75,-0.25
+evaluator,legal/exact/jev,legal/exact/logprob,shared eligible tasks,12,-0.3333,-0.6667,0.0
+evaluator,legal/llm/gemini,legal/llm/jev,shared eligible tasks,12,0.0833,-0.1667,0.3333
+evaluator,legal/llm/gemini,legal/llm/logprob,shared eligible tasks,12,-0.25,-0.6667,0.25
+evaluator,legal/llm/jev,legal/llm/logprob,shared eligible tasks,12,-0.3333,-0.6667,0.0
+evaluator,legal/none/gemini,legal/none/jev,shared eligible tasks,12,-0.1667,-0.4167,0.0
+evaluator,legal/none/gemini,legal/none/logprob,shared eligible tasks,12,-0.1667,-0.4167,0.0
+evaluator,legal/none/jev,legal/none/logprob,shared eligible tasks,12,0.0,-0.3333,0.3333
+evaluator,legal/swap/gemini,legal/swap/jev,shared eligible tasks,12,0.0833,0.0,0.25
+evaluator,legal/swap/gemini,legal/swap/logprob,shared eligible tasks,12,0.0,-0.25,0.25
+evaluator,legal/swap/jev,legal/swap/logprob,shared eligible tasks,12,-0.0833,-0.25,0.0
+evaluator,llm/corrupt100/gemini,llm/corrupt100/jev,shared eligible tasks,4,0.0,0.0,0.0
+evaluator,llm/corrupt100/gemini,llm/corrupt100/logprob,shared eligible tasks,4,0.25,0.0,0.75
+evaluator,llm/corrupt100/jev,llm/corrupt100/logprob,shared eligible tasks,12,0.0833,0.0,0.25
+evaluator,llm/corrupt25/gemini,llm/corrupt25/jev,shared eligible tasks,4,0.0,0.0,0.0
+evaluator,llm/corrupt25/gemini,llm/corrupt25/logprob,shared eligible tasks,4,0.0,0.0,0.0
+evaluator,llm/corrupt25/jev,llm/corrupt25/logprob,shared eligible tasks,12,0.0,0.0,0.0
+evaluator,llm/corrupt50/gemini,llm/corrupt50/jev,shared eligible tasks,4,0.0,0.0,0.0
+evaluator,llm/corrupt50/gemini,llm/corrupt50/logprob,shared eligible tasks,4,0.0,0.0,0.0
+evaluator,llm/corrupt50/jev,llm/corrupt50/logprob,shared eligible tasks,12,0.0,0.0,0.0
+evaluator,llm/exact/gemini,llm/exact/jev,shared eligible tasks,4,0.0,0.0,0.0
+evaluator,llm/exact/gemini,llm/exact/logprob,shared eligible tasks,4,0.25,0.0,0.75
+evaluator,llm/exact/jev,llm/exact/logprob,shared eligible tasks,12,0.0833,0.0,0.25
+evaluator,llm/llm/gemini,llm/llm/jev,shared eligible tasks,4,0.0,0.0,0.0
+evaluator,llm/llm/gemini,llm/llm/logprob,shared eligible tasks,4,0.25,0.0,0.75
+evaluator,llm/llm/jev,llm/llm/logprob,shared eligible tasks,12,0.0833,0.0,0.25
+evaluator,llm/none/gemini,llm/none/jev,shared eligible tasks,4,0.0,0.0,0.0
+evaluator,llm/none/gemini,llm/none/llm,shared eligible tasks,4,0.0,0.0,0.0
+evaluator,llm/none/gemini,llm/none/logprob,shared eligible tasks,4,0.25,0.0,0.75
+evaluator,llm/none/jev,llm/none/llm,shared eligible tasks,12,0.0,0.0,0.0
+evaluator,llm/none/jev,llm/none/logprob,shared eligible tasks,12,0.0833,0.0,0.25
+evaluator,llm/none/llm,llm/none/logprob,shared eligible tasks,12,0.0833,0.0,0.25
+evaluator,llm_diverse/corrupt100/gemini,llm_diverse/corrupt100/jev,shared eligible tasks,12,0.0,-0.25,0.25
+evaluator,llm_diverse/corrupt100/gemini,llm_diverse/corrupt100/logprob,shared eligible tasks,12,-0.0833,-0.3333,0.1667
+evaluator,llm_diverse/corrupt100/jev,llm_diverse/corrupt100/logprob,shared eligible tasks,12,-0.0833,-0.4167,0.25
+evaluator,llm_diverse/corrupt25/gemini,llm_diverse/corrupt25/jev,shared eligible tasks,12,0.0833,-0.25,0.4167
+evaluator,llm_diverse/corrupt25/gemini,llm_diverse/corrupt25/logprob,shared eligible tasks,12,0.0833,-0.25,0.4167
+evaluator,llm_diverse/corrupt25/jev,llm_diverse/corrupt25/logprob,shared eligible tasks,12,0.0,-0.25,0.25
+evaluator,llm_diverse/corrupt50/gemini,llm_diverse/corrupt50/jev,shared eligible tasks,12,-0.1667,-0.5,0.1667
+evaluator,llm_diverse/corrupt50/gemini,llm_diverse/corrupt50/logprob,shared eligible tasks,12,0.0833,-0.1667,0.3333
+evaluator,llm_diverse/corrupt50/jev,llm_diverse/corrupt50/logprob,shared eligible tasks,12,0.25,-0.0833,0.5833
+evaluator,llm_diverse/exact/gemini,llm_diverse/exact/jev,shared eligible tasks,12,0.0833,-0.25,0.4167
+evaluator,llm_diverse/exact/gemini,llm_diverse/exact/logprob,shared eligible tasks,12,0.0,-0.3333,0.3333
+evaluator,llm_diverse/exact/jev,llm_diverse/exact/logprob,shared eligible tasks,12,-0.0833,-0.4167,0.25
+evaluator,llm_diverse/llm/gemini,llm_diverse/llm/jev,shared eligible tasks,12,-0.0833,-0.3333,0.1667
+evaluator,llm_diverse/llm/gemini,llm_diverse/llm/logprob,shared eligible tasks,12,-0.1667,-0.5,0.1667
+evaluator,llm_diverse/llm/jev,llm_diverse/llm/logprob,shared eligible tasks,12,-0.0833,-0.4167,0.25
+evaluator,llm_diverse/none/gemini,llm_diverse/none/jev,shared eligible tasks,12,-0.0833,-0.3333,0.1667
+evaluator,llm_diverse/none/gemini,llm_diverse/none/llm,shared eligible tasks,12,-0.8333,-1.0,-0.5833
+evaluator,llm_diverse/none/gemini,llm_diverse/none/logprob,shared eligible tasks,12,0.0,-0.3333,0.3333
+evaluator,llm_diverse/none/jev,llm_diverse/none/llm,shared eligible tasks,12,-0.75,-1.0,-0.5
+evaluator,llm_diverse/none/jev,llm_diverse/none/logprob,shared eligible tasks,12,0.0833,-0.1667,0.3333
+evaluator,llm_diverse/none/llm,llm_diverse/none/logprob,shared eligible tasks,12,0.8333,0.5833,1.0
+evaluator,llm_diverse/swap/gemini,llm_diverse/swap/jev,shared eligible tasks,12,0.0,0.0,0.0
+evaluator,llm_diverse/swap/gemini,llm_diverse/swap/logprob,shared eligible tasks,12,-0.0833,-0.25,0.0
+evaluator,llm_diverse/swap/jev,llm_diverse/swap/logprob,shared eligible tasks,12,-0.0833,-0.25,0.0
+lookahead_vs_none,legal/corrupt100/gemini,legal/none/gemini,shared eligible tasks,12,0.0833,0.0,0.25
+corrupt_vs_exact,legal/corrupt100/gemini,legal/exact/gemini,shared eligible tasks,12,0.0,-0.25,0.25
+lookahead_vs_none,legal/corrupt100/jev,legal/none/jev,shared eligible tasks,12,0.0,-0.3333,0.3333
+corrupt_vs_exact,legal/corrupt100/jev,legal/exact/jev,shared eligible tasks,12,-0.0833,-0.4167,0.25
+lookahead_vs_none,legal/corrupt100/logprob,legal/none/logprob,shared eligible tasks,12,0.0,-0.25,0.25
+corrupt_vs_exact,legal/corrupt100/logprob,legal/exact/logprob,shared eligible tasks,12,-0.4167,-0.75,-0.0833
+lookahead_vs_none,legal/corrupt25/gemini,legal/none/gemini,shared eligible tasks,12,0.4167,0.1667,0.6667
+corrupt_vs_exact,legal/corrupt25/gemini,legal/exact/gemini,shared eligible tasks,12,0.3333,0.0833,0.5833
+lookahead_vs_none,legal/corrupt25/jev,legal/none/jev,shared eligible tasks,12,0.0833,0.0,0.25
+corrupt_vs_exact,legal/corrupt25/jev,legal/exact/jev,shared eligible tasks,12,0.0,0.0,0.0
+lookahead_vs_none,legal/corrupt25/logprob,legal/none/logprob,shared eligible tasks,12,0.3333,0.0833,0.5833
+corrupt_vs_exact,legal/corrupt25/logprob,legal/exact/logprob,shared eligible tasks,12,-0.0833,-0.4167,0.25
+lookahead_vs_none,legal/corrupt50/gemini,legal/none/gemini,shared eligible tasks,12,0.0833,0.0,0.25
+corrupt_vs_exact,legal/corrupt50/gemini,legal/exact/gemini,shared eligible tasks,12,0.0,-0.25,0.25
+lookahead_vs_none,legal/corrupt50/jev,legal/none/jev,shared eligible tasks,12,-0.0833,-0.3333,0.1667
+corrupt_vs_exact,legal/corrupt50/jev,legal/exact/jev,shared eligible tasks,12,-0.1667,-0.5,0.1667
+lookahead_vs_none,legal/corrupt50/logprob,legal/none/logprob,shared eligible tasks,12,0.1667,-0.1667,0.5
+corrupt_vs_exact,legal/corrupt50/logprob,legal/exact/logprob,shared eligible tasks,12,-0.25,-0.5833,0.0833
+lookahead_vs_none,legal/exact/gemini,legal/none/gemini,shared eligible tasks,12,0.0833,0.0,0.25
+lookahead_vs_none,legal/exact/jev,legal/none/jev,shared eligible tasks,12,0.0833,0.0,0.25
+lookahead_vs_none,legal/exact/logprob,legal/none/logprob,shared eligible tasks,12,0.4167,0.1667,0.6667
+lookahead_vs_none,legal/llm/gemini,legal/none/gemini,shared eligible tasks,12,0.3333,0.0833,0.5833
+lookahead_vs_none,legal/llm/jev,legal/none/jev,shared eligible tasks,12,0.0833,0.0,0.25
+lookahead_vs_none,legal/llm/logprob,legal/none/logprob,shared eligible tasks,12,0.4167,0.1667,0.6667
+lookahead_vs_none,legal/swap/gemini,legal/none/gemini,shared eligible tasks,12,0.0833,0.0,0.25
+corrupt_vs_exact,legal/swap/gemini,legal/exact/gemini,shared eligible tasks,12,0.0,-0.25,0.25
+lookahead_vs_none,legal/swap/jev,legal/none/jev,shared eligible tasks,12,-0.1667,-0.4167,0.0
+corrupt_vs_exact,legal/swap/jev,legal/exact/jev,shared eligible tasks,12,-0.25,-0.5,0.0
+lookahead_vs_none,legal/swap/logprob,legal/none/logprob,shared eligible tasks,12,-0.0833,-0.3333,0.1667
+corrupt_vs_exact,legal/swap/logprob,legal/exact/logprob,shared eligible tasks,12,-0.5,-0.75,-0.25
+lookahead_vs_none,llm/corrupt100/gemini,llm/none/gemini,shared eligible tasks,4,0.0,0.0,0.0
+corrupt_vs_exact,llm/corrupt100/gemini,llm/exact/gemini,shared eligible tasks,4,0.0,0.0,0.0
+lookahead_vs_none,llm/corrupt100/jev,llm/none/jev,shared eligible tasks,12,0.0,0.0,0.0
+corrupt_vs_exact,llm/corrupt100/jev,llm/exact/jev,shared eligible tasks,12,0.0,0.0,0.0
+lookahead_vs_none,llm/corrupt100/logprob,llm/none/logprob,shared eligible tasks,12,0.0,0.0,0.0
+corrupt_vs_exact,llm/corrupt100/logprob,llm/exact/logprob,shared eligible tasks,12,0.0,0.0,0.0
+lookahead_vs_none,llm/corrupt25/gemini,llm/none/gemini,shared eligible tasks,4,-0.25,-0.75,0.0
+corrupt_vs_exact,llm/corrupt25/gemini,llm/exact/gemini,shared eligible tasks,4,-0.25,-0.75,0.0
+lookahead_vs_none,llm/corrupt25/jev,llm/none/jev,shared eligible tasks,12,-0.0833,-0.25,0.0
+corrupt_vs_exact,llm/corrupt25/jev,llm/exact/jev,shared eligible tasks,12,-0.0833,-0.25,0.0
+lookahead_vs_none,llm/corrupt25/logprob,llm/none/logprob,shared eligible tasks,12,0.0,0.0,0.0
+corrupt_vs_exact,llm/corrupt25/logprob,llm/exact/logprob,shared eligible tasks,12,0.0,0.0,0.0
+lookahead_vs_none,llm/corrupt50/gemini,llm/none/gemini,shared eligible tasks,4,0.0,0.0,0.0
+corrupt_vs_exact,llm/corrupt50/gemini,llm/exact/gemini,shared eligible tasks,4,0.0,0.0,0.0
+lookahead_vs_none,llm/corrupt50/jev,llm/none/jev,shared eligible tasks,12,0.0,0.0,0.0
+corrupt_vs_exact,llm/corrupt50/jev,llm/exact/jev,shared eligible tasks,12,0.0,0.0,0.0
+lookahead_vs_none,llm/corrupt50/logprob,llm/none/logprob,shared eligible tasks,12,0.0833,0.0,0.25
+corrupt_vs_exact,llm/corrupt50/logprob,llm/exact/logprob,shared eligible tasks,12,0.0833,0.0,0.25
+lookahead_vs_none,llm/exact/gemini,llm/none/gemini,shared eligible tasks,4,0.0,0.0,0.0
+lookahead_vs_none,llm/exact/jev,llm/none/jev,shared eligible tasks,12,0.0,0.0,0.0
+lookahead_vs_none,llm/exact/logprob,llm/none/logprob,shared eligible tasks,12,0.0,0.0,0.0
+lookahead_vs_none,llm/llm/gemini,llm/none/gemini,shared eligible tasks,4,0.0,0.0,0.0
+lookahead_vs_none,llm/llm/jev,llm/none/jev,shared eligible tasks,12,0.0,0.0,0.0
+lookahead_vs_none,llm/llm/logprob,llm/none/logprob,shared eligible tasks,12,0.0,0.0,0.0
+lookahead_vs_none,llm_diverse/corrupt100/gemini,llm_diverse/none/gemini,shared eligible tasks,12,0.1667,-0.1667,0.5
+corrupt_vs_exact,llm_diverse/corrupt100/gemini,llm_diverse/exact/gemini,shared eligible tasks,12,0.0,-0.25,0.25
+lookahead_vs_none,llm_diverse/corrupt100/jev,llm_diverse/none/jev,shared eligible tasks,12,0.0833,-0.25,0.4167
+corrupt_vs_exact,llm_diverse/corrupt100/jev,llm_diverse/exact/jev,shared eligible tasks,12,0.0833,-0.1667,0.3333
+lookahead_vs_none,llm_diverse/corrupt100/logprob,llm_diverse/none/logprob,shared eligible tasks,12,0.25,-0.0833,0.5833
+corrupt_vs_exact,llm_diverse/corrupt100/logprob,llm_diverse/exact/logprob,shared eligible tasks,12,0.0833,-0.1667,0.3333
+lookahead_vs_none,llm_diverse/corrupt25/gemini,llm_diverse/none/gemini,shared eligible tasks,12,0.25,0.0,0.5
+corrupt_vs_exact,llm_diverse/corrupt25/gemini,llm_diverse/exact/gemini,shared eligible tasks,12,0.0833,-0.1667,0.3333
+lookahead_vs_none,llm_diverse/corrupt25/jev,llm_diverse/none/jev,shared eligible tasks,12,0.0833,-0.1667,0.3333
+corrupt_vs_exact,llm_diverse/corrupt25/jev,llm_diverse/exact/jev,shared eligible tasks,12,0.0833,0.0,0.25
+lookahead_vs_none,llm_diverse/corrupt25/logprob,llm_diverse/none/logprob,shared eligible tasks,12,0.1667,-0.1667,0.5
+corrupt_vs_exact,llm_diverse/corrupt25/logprob,llm_diverse/exact/logprob,shared eligible tasks,12,0.0,-0.25,0.25
+lookahead_vs_none,llm_diverse/corrupt50/gemini,llm_diverse/none/gemini,shared eligible tasks,12,0.0,-0.3333,0.3333
+corrupt_vs_exact,llm_diverse/corrupt50/gemini,llm_diverse/exact/gemini,shared eligible tasks,12,-0.1667,-0.5,0.1667
+lookahead_vs_none,llm_diverse/corrupt50/jev,llm_diverse/none/jev,shared eligible tasks,12,0.0833,-0.1667,0.3333
+corrupt_vs_exact,llm_diverse/corrupt50/jev,llm_diverse/exact/jev,shared eligible tasks,12,0.0833,-0.1667,0.3333
+lookahead_vs_none,llm_diverse/corrupt50/logprob,llm_diverse/none/logprob,shared eligible tasks,12,-0.0833,-0.3333,0.1667
+corrupt_vs_exact,llm_diverse/corrupt50/logprob,llm_diverse/exact/logprob,shared eligible tasks,12,-0.25,-0.5,0.0
+lookahead_vs_none,llm_diverse/exact/gemini,llm_diverse/none/gemini,shared eligible tasks,12,0.1667,-0.1667,0.5
+lookahead_vs_none,llm_diverse/exact/jev,llm_diverse/none/jev,shared eligible tasks,12,0.0,-0.25,0.25
+lookahead_vs_none,llm_diverse/exact/logprob,llm_diverse/none/logprob,shared eligible tasks,12,0.1667,0.0,0.4167
+lookahead_vs_none,llm_diverse/llm/gemini,llm_diverse/none/gemini,shared eligible tasks,12,0.0,-0.25,0.25
+lookahead_vs_none,llm_diverse/llm/jev,llm_diverse/none/jev,shared eligible tasks,12,0.0,-0.25,0.25
+lookahead_vs_none,llm_diverse/llm/logprob,llm_diverse/none/logprob,shared eligible tasks,12,0.1667,0.0,0.4167
+lookahead_vs_none,llm_diverse/swap/gemini,llm_diverse/none/gemini,shared eligible tasks,12,0.0,-0.3333,0.3333
+corrupt_vs_exact,llm_diverse/swap/gemini,llm_diverse/exact/gemini,shared eligible tasks,12,-0.1667,-0.4167,0.0
+lookahead_vs_none,llm_diverse/swap/jev,llm_diverse/none/jev,shared eligible tasks,12,-0.0833,-0.4167,0.25
+corrupt_vs_exact,llm_diverse/swap/jev,llm_diverse/exact/jev,shared eligible tasks,12,-0.0833,-0.4167,0.25
+lookahead_vs_none,llm_diverse/swap/logprob,llm_diverse/none/logprob,shared eligible tasks,12,0.0833,-0.25,0.4167
+corrupt_vs_exact,llm_diverse/swap/logprob,llm_diverse/exact/logprob,shared eligible tasks,12,-0.0833,-0.4167,0.25
+vs_direct_end_to_end,llm/corrupt100/gemini,direct,all tasks,12,-0.6667,-0.9167,-0.4167
+vs_direct_end_to_end,llm/corrupt100/jev,direct,all tasks,12,0.0,0.0,0.0
+vs_direct_end_to_end,llm/corrupt100/logprob,direct,all tasks,12,-0.0833,-0.25,0.0
+vs_direct_end_to_end,llm/corrupt25/gemini,direct,all tasks,12,-0.75,-1.0,-0.5
+vs_direct_end_to_end,llm/corrupt25/jev,direct,all tasks,12,-0.0833,-0.25,0.0
+vs_direct_end_to_end,llm/corrupt25/logprob,direct,all tasks,12,-0.0833,-0.25,0.0
+vs_direct_end_to_end,llm/corrupt50/gemini,direct,all tasks,12,-0.6667,-0.9167,-0.4167
+vs_direct_end_to_end,llm/corrupt50/jev,direct,all tasks,12,0.0,0.0,0.0
+vs_direct_end_to_end,llm/corrupt50/logprob,direct,all tasks,12,0.0,0.0,0.0
+vs_direct_end_to_end,llm/exact/gemini,direct,all tasks,12,-0.6667,-0.9167,-0.4167
+vs_direct_end_to_end,llm/exact/jev,direct,all tasks,12,0.0,0.0,0.0
+vs_direct_end_to_end,llm/exact/logprob,direct,all tasks,12,-0.0833,-0.25,0.0
+vs_direct_end_to_end,llm/llm/gemini,direct,all tasks,12,-0.6667,-0.9167,-0.4167
+vs_direct_end_to_end,llm/llm/jev,direct,all tasks,12,0.0,0.0,0.0
+vs_direct_end_to_end,llm/llm/logprob,direct,all tasks,12,-0.0833,-0.25,0.0
+vs_direct_end_to_end,llm/none/gemini,direct,all tasks,12,-0.6667,-0.9167,-0.4167
+vs_direct_end_to_end,llm/none/jev,direct,all tasks,12,0.0,0.0,0.0
+vs_direct_end_to_end,llm/none/llm,direct,all tasks,12,0.0,0.0,0.0
+vs_direct_end_to_end,llm/none/logprob,direct,all tasks,12,-0.0833,-0.25,0.0
+vs_direct_end_to_end,llm/swap/gemini,direct,all tasks,12,-0.9167,-1.0,-0.75
+vs_direct_end_to_end,llm/swap/jev,direct,all tasks,12,-1.0,-1.0,-1.0
+vs_direct_end_to_end,llm/swap/logprob,direct,all tasks,12,-1.0,-1.0,-1.0

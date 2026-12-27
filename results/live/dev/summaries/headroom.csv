@@ -1,0 +1,5 @@
+pool,n_tasks,direct_accuracy,pool_oracle_accuracy,generation_headroom,mixed_pool_rate,evaluator,n_records,selection_accuracy_all_tasks,selection_headroom,random_accuracy_in_pool
+llm,20,0.25,0.25,0.75,0.0,gemini,5,0.25,0.0,1.0
+llm,20,0.25,0.25,0.75,0.0,jev,5,0.25,0.0,1.0
+llm,20,0.25,0.25,0.75,0.0,llm,5,0.25,0.0,1.0
+llm,20,0.25,0.25,0.75,0.0,logprob,5,0.25,0.0,1.0

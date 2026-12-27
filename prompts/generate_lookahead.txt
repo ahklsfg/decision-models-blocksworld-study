@@ -1,0 +1,10 @@
+{rules}
+
+Current state: {state}
+
+For each candidate move below, predict the state that results from applying that one move to the current state.
+
+Candidate moves:
+{options}
+
+Write each predicted state in the same bracket notation as above. Reply with only a JSON object that maps each candidate letter to its predicted state, for example: {{"A": "[A B] [C]", "B": "[A] [B] [C]"}}

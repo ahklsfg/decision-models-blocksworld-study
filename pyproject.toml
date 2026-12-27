@@ -1,0 +1,9 @@
+[project]
+name = "decision-research"
+version = "0.1.0"
+description = "Pilot: one-pass decision models as action selectors for LLM planning with imperfect lookahead"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

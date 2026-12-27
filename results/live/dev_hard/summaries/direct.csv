@@ -1,0 +1,2 @@
+n_tasks,n_records,accuracy_all_tasks,invalid_action_rate,mean_regret_valid,mean_latency_s,truncated_rate,total_tokens,reasoning_tokens
+12,12,1.0,0.0,0.0,69.4299,0.0,72260,68895

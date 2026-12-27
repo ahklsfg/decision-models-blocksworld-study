@@ -1,0 +1,11 @@
+{rules}
+
+Current state: {state}
+Goal state: {goal}
+
+Candidate next moves:
+{options}
+
+Question: {question}
+
+Think briefly if needed, then finish with a final line of the form "ANSWER: <letter>".

@@ -1,0 +1,7 @@
+Blocksworld rules:
+- Blocks have unique letter names and are arranged in stacks on a table.
+- A state is written as a list of stacks. Each stack is written in square brackets from bottom to top. Example: [A B] [C] means B is on top of A, and C is alone on the table. The order in which the stacks are listed does not matter.
+- Only the top block of a stack can be moved.
+- A move puts one top block either onto the top block of another stack ("move X onto Y") or onto the table as a new stack ("move X to table").
+- A block that is already alone on the table cannot be moved to the table.
+- Every move costs 1. The objective is to reach the goal state in as few moves as possible.

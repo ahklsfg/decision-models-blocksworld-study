@@ -1,0 +1,1207 @@
+{
+ "states": {
+  "development": 20,
+  "development_hard": 12,
+  "held_out_unused": 100
+ },
+ "phase1_truncated": {
+  "deepseek_calls": 15,
+  "finish_length": 15
+ },
+ "phase2": {
+  "candidates": 13,
+  "optimal_candidates": 13,
+  "direct_optimal": [
+   5,
+   5
+  ],
+  "llm_pool": {
+   "llm": {
+    "none": [
+     5,
+     5
+    ],
+    "exact": [
+     5,
+     5
+    ],
+    "llm": [
+     5,
+     5
+    ],
+    "corrupt25": [
+     5,
+     5
+    ],
+    "corrupt50": [
+     5,
+     5
+    ],
+    "corrupt100": [
+     5,
+     5
+    ]
+   },
+   "jev": {
+    "none": [
+     5,
+     5
+    ],
+    "exact": [
+     5,
+     5
+    ],
+    "llm": [
+     5,
+     5
+    ],
+    "corrupt25": [
+     5,
+     5
+    ],
+    "corrupt50": [
+     5,
+     5
+    ],
+    "corrupt100": [
+     5,
+     5
+    ]
+   },
+   "gemini": {
+    "none": [
+     5,
+     5
+    ],
+    "exact": [
+     5,
+     5
+    ],
+    "llm": [
+     5,
+     5
+    ],
+    "corrupt25": [
+     5,
+     5
+    ],
+    "corrupt50": [
+     5,
+     5
+    ],
+    "corrupt100": [
+     5,
+     5
+    ]
+   },
+   "logprob": {
+    "none": [
+     5,
+     5
+    ],
+    "exact": [
+     5,
+     5
+    ],
+    "llm": [
+     5,
+     5
+    ],
+    "corrupt25": [
+     5,
+     5
+    ],
+    "corrupt50": [
+     5,
+     5
+    ],
+    "corrupt100": [
+     5,
+     5
+    ]
+   }
+  },
+  "legal_pool": {
+   "llm": {
+    "none": [
+     5,
+     5
+    ],
+    "exact": [
+     5,
+     5
+    ],
+    "llm": [
+     5,
+     5
+    ],
+    "corrupt25": [
+     5,
+     5
+    ],
+    "corrupt50": [
+     5,
+     5
+    ],
+    "corrupt100": [
+     5,
+     5
+    ],
+    "swap": [
+     5,
+     5
+    ]
+   },
+   "jev": {
+    "none": [
+     2,
+     5
+    ],
+    "exact": [
+     1,
+     5
+    ],
+    "llm": [
+     3,
+     5
+    ],
+    "corrupt25": [
+     2,
+     5
+    ],
+    "corrupt50": [
+     1,
+     5
+    ],
+    "corrupt100": [
+     1,
+     5
+    ],
+    "swap": [
+     2,
+     5
+    ]
+   },
+   "gemini": {
+    "none": [
+     3,
+     5
+    ],
+    "exact": [
+     2,
+     5
+    ],
+    "llm": [
+     3,
+     5
+    ],
+    "corrupt25": [
+     4,
+     5
+    ],
+    "corrupt50": [
+     3,
+     5
+    ],
+    "corrupt100": [
+     1,
+     5
+    ],
+    "swap": [
+     2,
+     5
+    ]
+   },
+   "logprob": {
+    "none": [
+     4,
+     5
+    ],
+    "exact": [
+     3,
+     5
+    ],
+    "llm": [
+     2,
+     5
+    ],
+    "corrupt25": [
+     2,
+     5
+    ],
+    "corrupt50": [
+     4,
+     5
+    ],
+    "corrupt100": [
+     2,
+     5
+    ],
+    "swap": [
+     2,
+     5
+    ]
+   }
+  }
+ },
+ "phase3_all20": {
+  "llm": {
+   "none": [
+    5,
+    5
+   ],
+   "exact": [
+    5,
+    5
+   ],
+   "llm": [
+    5,
+    5
+   ],
+   "corrupt25": [
+    5,
+    5
+   ],
+   "corrupt50": [
+    5,
+    5
+   ],
+   "corrupt100": [
+    5,
+    5
+   ],
+   "swap": [
+    5,
+    5
+   ]
+  },
+  "jev": {
+   "none": [
+    13,
+    20
+   ],
+   "exact": [
+    10,
+    20
+   ],
+   "llm": [
+    11,
+    20
+   ],
+   "corrupt25": [
+    10,
+    20
+   ],
+   "corrupt50": [
+    6,
+    20
+   ],
+   "corrupt100": [
+    7,
+    20
+   ],
+   "swap": [
+    5,
+    20
+   ]
+  },
+  "gemini": {
+   "none": [
+    9,
+    20
+   ],
+   "exact": [
+    14,
+    20
+   ],
+   "llm": [
+    15,
+    20
+   ],
+   "corrupt25": [
+    14,
+    20
+   ],
+   "corrupt50": [
+    9,
+    20
+   ],
+   "corrupt100": [
+    7,
+    20
+   ],
+   "swap": [
+    4,
+    20
+   ]
+  },
+  "logprob": {
+   "none": [
+    9,
+    20
+   ],
+   "exact": [
+    11,
+    20
+   ],
+   "llm": [
+    10,
+    20
+   ],
+   "corrupt25": [
+    9,
+    20
+   ],
+   "corrupt50": [
+    10,
+    20
+   ],
+   "corrupt100": [
+    7,
+    20
+   ],
+   "swap": [
+    5,
+    20
+   ]
+  }
+ },
+ "phase3_other15": {
+  "jev": {
+   "none": [
+    11,
+    15
+   ],
+   "exact": [
+    9,
+    15
+   ],
+   "llm": [
+    8,
+    15
+   ],
+   "corrupt25": [
+    8,
+    15
+   ],
+   "corrupt50": [
+    5,
+    15
+   ],
+   "corrupt100": [
+    6,
+    15
+   ],
+   "swap": [
+    3,
+    15
+   ]
+  },
+  "gemini": {
+   "none": [
+    6,
+    15
+   ],
+   "exact": [
+    12,
+    15
+   ],
+   "llm": [
+    12,
+    15
+   ],
+   "corrupt25": [
+    10,
+    15
+   ],
+   "corrupt50": [
+    6,
+    15
+   ],
+   "corrupt100": [
+    6,
+    15
+   ],
+   "swap": [
+    2,
+    15
+   ]
+  },
+  "logprob": {
+   "none": [
+    5,
+    15
+   ],
+   "exact": [
+    8,
+    15
+   ],
+   "llm": [
+    8,
+    15
+   ],
+   "corrupt25": [
+    7,
+    15
+   ],
+   "corrupt50": [
+    6,
+    15
+   ],
+   "corrupt100": [
+    5,
+    15
+   ],
+   "swap": [
+    3,
+    15
+   ]
+  }
+ },
+ "phase3_random_legal": 0.314,
+ "phase3_paired_none_exact": {
+  "jev": {
+   "n": 20,
+   "fixed": 0,
+   "broken": 3,
+   "p_sign": 0.25
+  },
+  "gemini": {
+   "n": 20,
+   "fixed": 6,
+   "broken": 1,
+   "p_sign": 0.125
+  },
+  "logprob": {
+   "n": 20,
+   "fixed": 4,
+   "broken": 2,
+   "p_sign": 0.688
+  }
+ },
+ "phase3_paired_exact_swap": {
+  "jev": {
+   "n": 20,
+   "fixed": 1,
+   "broken": 6,
+   "p_sign": 0.125
+  },
+  "gemini": {
+   "n": 20,
+   "fixed": 0,
+   "broken": 10,
+   "p_sign": 0.002
+  },
+  "logprob": {
+   "n": 20,
+   "fixed": 0,
+   "broken": 6,
+   "p_sign": 0.031
+  }
+ },
+ "phase3_corruption_by_class": {
+  "jev": {
+   "misleading": {
+    "n": 65,
+    "exact": 0.49,
+    "corrupted": 0.31
+   },
+   "irrelevant": {
+    "n": 15,
+    "exact": 0.53,
+    "corrupted": 0.53
+   }
+  },
+  "gemini": {
+   "misleading": {
+    "n": 65,
+    "exact": 0.75,
+    "corrupted": 0.37
+   },
+   "irrelevant": {
+    "n": 15,
+    "exact": 0.47,
+    "corrupted": 0.67
+   }
+  },
+  "logprob": {
+   "misleading": {
+    "n": 65,
+    "exact": 0.58,
+    "corrupted": 0.35
+   },
+   "irrelevant": {
+    "n": 15,
+    "exact": 0.4,
+    "corrupted": 0.53
+   }
+  }
+ },
+ "phase3_llm_lookahead": [
+  120,
+  120
+ ],
+ "phase3_format_noise": {
+  "jev": {
+   "prompts_differing_in_stack_order": 16,
+   "picks_changed": 6
+  },
+  "gemini": {
+   "prompts_differing_in_stack_order": 16,
+   "picks_changed": 3
+  },
+  "logprob": {
+   "prompts_differing_in_stack_order": 16,
+   "picks_changed": 1
+  }
+ },
+ "hard_reasoning_on": {
+  "direct": [
+   12,
+   12
+  ],
+  "original": {
+   "legal": 16,
+   "optimal": 15,
+   "mixed_pools": 1,
+   "random": 0.96
+  },
+  "diverse": {
+   "legal": 48,
+   "optimal": 16,
+   "mixed_pools": 12,
+   "random": 0.33
+  }
+ },
+ "phase4": {
+  "llm": {
+   "llm": {
+    "none": [
+     12,
+     12
+    ]
+   },
+   "jev": {
+    "none": [
+     12,
+     12
+    ],
+    "exact": [
+     12,
+     12
+    ],
+    "llm": [
+     12,
+     12
+    ],
+    "corrupt25": [
+     11,
+     12
+    ],
+    "corrupt50": [
+     12,
+     12
+    ],
+    "corrupt100": [
+     12,
+     12
+    ],
+    "swap": [
+     0,
+     1
+    ]
+   },
+   "gemini": {
+    "none": [
+     4,
+     4
+    ],
+    "exact": [
+     4,
+     4
+    ],
+    "llm": [
+     4,
+     4
+    ],
+    "corrupt25": [
+     3,
+     4
+    ],
+    "corrupt50": [
+     4,
+     4
+    ],
+    "corrupt100": [
+     4,
+     4
+    ],
+    "swap": [
+     1,
+     1
+    ]
+   },
+   "logprob": {
+    "none": [
+     11,
+     12
+    ],
+    "exact": [
+     11,
+     12
+    ],
+    "llm": [
+     11,
+     12
+    ],
+    "corrupt25": [
+     11,
+     12
+    ],
+    "corrupt50": [
+     12,
+     12
+    ],
+    "corrupt100": [
+     11,
+     12
+    ],
+    "swap": [
+     0,
+     1
+    ]
+   }
+  },
+  "llm_diverse": {
+   "llm": {
+    "none": [
+     12,
+     12
+    ]
+   },
+   "jev": {
+    "none": [
+     3,
+     12
+    ],
+    "exact": [
+     3,
+     12
+    ],
+    "llm": [
+     3,
+     12
+    ],
+    "corrupt25": [
+     4,
+     12
+    ],
+    "corrupt50": [
+     4,
+     12
+    ],
+    "corrupt100": [
+     4,
+     12
+    ],
+    "swap": [
+     2,
+     12
+    ]
+   },
+   "gemini": {
+    "none": [
+     2,
+     12
+    ],
+    "exact": [
+     4,
+     12
+    ],
+    "llm": [
+     2,
+     12
+    ],
+    "corrupt25": [
+     5,
+     12
+    ],
+    "corrupt50": [
+     2,
+     12
+    ],
+    "corrupt100": [
+     4,
+     12
+    ],
+    "swap": [
+     2,
+     12
+    ]
+   },
+   "logprob": {
+    "none": [
+     2,
+     12
+    ],
+    "exact": [
+     4,
+     12
+    ],
+    "llm": [
+     4,
+     12
+    ],
+    "corrupt25": [
+     4,
+     12
+    ],
+    "corrupt50": [
+     1,
+     12
+    ],
+    "corrupt100": [
+     5,
+     12
+    ],
+    "swap": [
+     3,
+     12
+    ]
+   }
+  },
+  "legal": {
+   "jev": {
+    "none": [
+     2,
+     12
+    ],
+    "exact": [
+     3,
+     12
+    ],
+    "llm": [
+     3,
+     12
+    ],
+    "corrupt25": [
+     3,
+     12
+    ],
+    "corrupt50": [
+     1,
+     12
+    ],
+    "corrupt100": [
+     2,
+     12
+    ],
+    "swap": [
+     0,
+     12
+    ]
+   },
+   "gemini": {
+    "none": [
+     0,
+     12
+    ],
+    "exact": [
+     1,
+     12
+    ],
+    "llm": [
+     4,
+     12
+    ],
+    "corrupt25": [
+     5,
+     12
+    ],
+    "corrupt50": [
+     1,
+     12
+    ],
+    "corrupt100": [
+     1,
+     12
+    ],
+    "swap": [
+     1,
+     12
+    ]
+   },
+   "logprob": {
+    "none": [
+     2,
+     12
+    ],
+    "exact": [
+     7,
+     12
+    ],
+    "llm": [
+     7,
+     12
+    ],
+    "corrupt25": [
+     6,
+     12
+    ],
+    "corrupt50": [
+     4,
+     12
+    ],
+    "corrupt100": [
+     2,
+     12
+    ],
+    "swap": [
+     1,
+     12
+    ]
+   }
+  }
+ },
+ "phase4_paired_none_exact_legal": {
+  "jev": {
+   "n": 12,
+   "fixed": 1,
+   "broken": 0,
+   "p_sign": 1.0
+  },
+  "gemini": {
+   "n": 12,
+   "fixed": 1,
+   "broken": 0,
+   "p_sign": 1.0
+  },
+  "logprob": {
+   "n": 12,
+   "fixed": 5,
+   "broken": 0,
+   "p_sign": 0.062
+  }
+ },
+ "phase4_random_legal": 0.179,
+ "phase4_llm_lookahead": [
+  152,
+  152
+ ],
+ "phase4_rejected_calls": 48,
+ "reasoning_probe_tokens": {
+  "default": [
+   5417,
+   11688
+  ],
+  "effort_high": [
+   10365,
+   7717
+  ],
+  "effort_low": [
+   10510,
+   6717
+  ],
+  "effort_none": [
+   0,
+   0
+  ],
+  "thinking_disabled": [
+   0,
+   0
+  ]
+ },
+ "phase5": {
+  "A_direct_on": 12,
+  "B_direct_off": 8,
+  "A_vs_B_sign_p": 0.125,
+  "A_ci": [
+   0.76,
+   1.0
+  ],
+  "B_ci": [
+   0.39,
+   0.86
+  ],
+  "original": {
+   "proposed": 48,
+   "legal": 32,
+   "illegal": 16,
+   "oracle": 8,
+   "random_expected": 4.2,
+   "states_without_optimal": [
+    "devhard-001",
+    "devhard-003",
+    "devhard-005",
+    "devhard-011"
+   ],
+   "systems": {
+    "llm": {
+     "none": [
+      6,
+      12
+     ],
+     "exact": [
+      6,
+      12
+     ],
+     "llm": [
+      7,
+      12
+     ],
+     "llm_full": [
+      6,
+      12
+     ]
+    },
+    "jev": {
+     "none": [
+      2,
+      12
+     ],
+     "exact": [
+      4,
+      12
+     ],
+     "llm": [
+      4,
+      12
+     ],
+     "llm_full": [
+      4,
+      12
+     ]
+    },
+    "gemini": {
+     "none": [
+      6,
+      12
+     ],
+     "exact": [
+      5,
+      12
+     ],
+     "llm": [
+      4,
+      12
+     ],
+     "llm_full": [
+      4,
+      12
+     ]
+    },
+    "logprob": {
+     "none": [
+      4,
+      12
+     ],
+     "exact": [
+      5,
+      12
+     ],
+     "llm": [
+      5,
+      12
+     ],
+     "llm_full": [
+      4,
+      12
+     ]
+    }
+   },
+   "best_minus_B": -1,
+   "worst_minus_B": -6,
+   "vs_B_no_lookahead": {
+    "llm": {
+     "system_only_right": 0,
+     "B_only_right": 2
+    },
+    "jev": {
+     "system_only_right": 0,
+     "B_only_right": 6
+    },
+    "gemini": {
+     "system_only_right": 0,
+     "B_only_right": 2
+    },
+    "logprob": {
+     "system_only_right": 0,
+     "B_only_right": 4
+    }
+   },
+   "given_optimal_in_nontrivial_pool": {
+    "llm": [
+     5,
+     7
+    ],
+    "jev": [
+     1,
+     7
+    ],
+    "gemini": [
+     5,
+     7
+    ],
+    "logprob": [
+     3,
+     7
+    ]
+   },
+   "random_given_optimal_nontrivial": 3.2
+  },
+  "diverse": {
+   "proposed": 48,
+   "legal": 38,
+   "illegal": 10,
+   "oracle": 8,
+   "random_expected": 3.2,
+   "states_without_optimal": [
+    "devhard-001",
+    "devhard-003",
+    "devhard-005",
+    "devhard-009"
+   ],
+   "systems": {
+    "llm": {
+     "none": [
+      7,
+      12
+     ],
+     "exact": [
+      6,
+      12
+     ],
+     "llm": [
+      6,
+      12
+     ],
+     "llm_full": [
+      6,
+      12
+     ]
+    },
+    "jev": {
+     "none": [
+      3,
+      12
+     ],
+     "exact": [
+      3,
+      12
+     ],
+     "llm": [
+      3,
+      12
+     ],
+     "llm_full": [
+      3,
+      12
+     ]
+    },
+    "gemini": {
+     "none": [
+      4,
+      12
+     ],
+     "exact": [
+      5,
+      12
+     ],
+     "llm": [
+      5,
+      12
+     ],
+     "llm_full": [
+      5,
+      12
+     ]
+    },
+    "logprob": {
+     "none": [
+      2,
+      12
+     ],
+     "exact": [
+      1,
+      12
+     ],
+     "llm": [
+      1,
+      12
+     ],
+     "llm_full": [
+      1,
+      12
+     ]
+    }
+   },
+   "best_minus_B": -1,
+   "worst_minus_B": -7,
+   "vs_B_no_lookahead": {
+    "llm": {
+     "system_only_right": 1,
+     "B_only_right": 2
+    },
+    "jev": {
+     "system_only_right": 1,
+     "B_only_right": 6
+    },
+    "gemini": {
+     "system_only_right": 0,
+     "B_only_right": 4
+    },
+    "logprob": {
+     "system_only_right": 0,
+     "B_only_right": 6
+    }
+   },
+   "given_optimal_in_nontrivial_pool": {
+    "llm": [
+     7,
+     8
+    ],
+    "jev": [
+     3,
+     8
+    ],
+    "gemini": [
+     4,
+     8
+    ],
+    "logprob": [
+     2,
+     8
+    ]
+   },
+   "random_given_optimal_nontrivial": 3.2
+  },
+  "B_wrong": [
+   "devhard-001",
+   "devhard-003",
+   "devhard-005",
+   "devhard-011"
+  ],
+  "lookahead_off": [
+   67,
+   70
+  ],
+  "lookahead_on": [
+   70,
+   70
+  ]
+ },
+ "openrouter_ledger": {
+  "entries": 1550,
+  "ok": 1498,
+  "failed_charged_at_estimate": 52,
+  "counted_usd": 0.064153,
+  "billed_usd": 0.059401
+ },
+ "opencode_go_stored_records": {
+  "calls": 397,
+  "completion_tokens": 1410520,
+  "reasoning_tokens": 1338669,
+  "list_usd": 0.863,
+  "latency_h": 4.601
+ }
+}

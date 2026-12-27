@@ -1,0 +1,11 @@
+{rules}
+
+Current state: {state}
+Goal state: {goal}
+
+Candidate next moves:
+{options}
+
+Question: {question}
+
+Reply with only the letter of the best candidate.

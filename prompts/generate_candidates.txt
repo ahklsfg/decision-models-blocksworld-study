@@ -1,0 +1,8 @@
+{rules}
+
+Current state: {state}
+Goal state: {goal}
+
+Propose up to {k} distinct candidate next moves that could be good first steps toward the goal. Use exactly the formats "move X onto Y" or "move X to table".
+
+Reply with only a JSON object of this form: {{"candidates": ["move X onto Y", "move X to table"]}}

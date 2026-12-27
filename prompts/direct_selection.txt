@@ -1,0 +1,8 @@
+{rules}
+
+Current state: {state}
+Goal state: {goal}
+
+Choose the single best next move. Use exactly the format "move X onto Y" or "move X to table".
+
+Reply with only a JSON object of this form: {{"action": "move X onto Y"}}

@@ -1,0 +1,10 @@
+{rules}
+
+Current state: {state}
+Goal state: {goal}
+
+You are the proposal step of a search procedure. A separate evaluator will compare your proposals and choose one, so do not narrow the list down to the single move you would pick yourself.
+
+List exactly {k} distinct legal next moves that are worth exploring from the current state, covering different ways of making progress toward the goal. If fewer than {k} legal moves exist, list all of them. Use exactly the formats "move X onto Y" or "move X to table".
+
+Reply with only a JSON object of this form: {{"candidates": ["move X onto Y", "move X to table"]}}

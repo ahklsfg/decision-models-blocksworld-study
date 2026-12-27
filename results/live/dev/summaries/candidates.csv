@@ -1,0 +1,2 @@
+pool,optimal_share_of_candidates,mixed_pool_rate,n_tasks,n_pools,mean_generated,invalid_action_rate,duplicate_rate,mean_valid_candidates,empty_pool_rate,parse_failure_rate,oracle_accuracy_all_tasks,mean_min_regret,truncated_rate,total_tokens,reasoning_tokens
+llm,1.0,0.0,20,5,2.6,0.0,0.0,2.6,0.0,0.0,0.25,0.0,0.0,21704,20148
